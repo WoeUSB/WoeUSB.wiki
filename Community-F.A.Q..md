@@ -21,6 +21,12 @@ Source: https://www.gnu.org/prep/standards/html_node/System-Portability.html
 ### The build failed with `/usr/bin/install: target '<fraction of directory name>/debian/<...>' is not a directory` and `Makefile:<lineno.>: recipe for target 'install-binPROGRAMS' failed`
 Currently due to build system's restriction build will likely fail if the **path of the source code contains spaces or single quotes**, Refer issue #84 for more info.
 
+## Creating Bootable Windows Media
+### Why does WoeUSB can't find my external usb drive after I use the eject button in FileManager etc. to unmount its filesystems?
+It probably detaches the entire USB device instead of just unmounting the filesystem, use `umount /dev/sdXN` command(requires root access) or `udisksctl unmount --block-device /dev/sdXN` command in terminal instead.
+
+If you prefer GUI, the "stop" button in GNOME Disks can help.
+
 ## Booting from Built USB
 ### My Windows 7 installation media failed to boot with error regarding to SecureBoot
 The EFI bootloader provided by Windows 7 **isn't signed** so it won't be trusted by SecureBoot.  You have to disable SecureBoot to boot this disk
