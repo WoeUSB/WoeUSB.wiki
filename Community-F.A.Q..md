@@ -22,7 +22,7 @@ Source: https://www.gnu.org/prep/standards/html_node/System-Portability.html
 Currently due to build system's restriction build will likely fail if the **path of the source code contains spaces or single quotes**, Refer issue #84 for more info.
 
 ## Creating Bootable Windows Media
-### Why does WoeUSB can't find my external usb drive after I use the eject button in FileManager etc. to unmount its filesystems?
+### Why does WoeUSB can't find my external usb drive after I use the "eject" button in FileManager etc. to unmount its filesystems?
 It probably detaches the entire USB device instead of just unmounting the filesystem, use `umount /dev/sdXN` command(requires root access) or `udisksctl unmount --block-device /dev/sdXN` command in terminal instead.
 
 If you prefer GUI, the "stop" button in GNOME Disks can help.
