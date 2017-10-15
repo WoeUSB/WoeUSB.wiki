@@ -1,4 +1,4 @@
-Here are some long-term directions WoeUSB may move on to.
+Here are some long-term directions WoeUSB may move on to:
 
 ## NTFS Support
 It is possible to support using NTFS and even exFAT as the target filesystem thanks for the UEFI FS drivers, this overcomes the FAT 4GiB single file size limit, allows Windows image and other files that are over 4GiB.
