@@ -1,10 +1,8 @@
 This is the place where questions and answers (if available) are yet included in the officially distributed F.A.Q..  
 Feel free to add new questions here.
 
-## The build failed with `/usr/bin/install: target '<fraction of directory name>/debian/<...>' is not a directory` and `Makefile:<lineno.>: recipe for target 'install-binPROGRAMS' failed`
-Currently due to build system's restriction build will likely fail if the **path of the source code contains spaces or single quotes**, Refer issue #84 for more info.
-
-## Why "Woe"?
+## WoeUSB Itself
+### Why "Woe"?
 For anyone that curious about the usage of "Woe", here's the idea from GNU Coding Standard:
 
 > If you do support Windows, please do not abbreviate it as “win”. 
@@ -16,5 +14,9 @@ For anyone that curious about the usage of "Woe", here's the idea from GNU Codin
 
 Source: https://www.gnu.org/prep/standards/html_node/System-Portability.html
 
-## Does WoeUSB Compatible with Mac OS?
+### Does WoeUSB Compatible with Mac OS?
 **No.**  WoeUSB relies on sysfs filesystem and other feature that only provided by the Linux kernel, so as of now it is not compatible with Mac OS.
+
+## Building WoeUSB
+### The build failed with `/usr/bin/install: target '<fraction of directory name>/debian/<...>' is not a directory` and `Makefile:<lineno.>: recipe for target 'install-binPROGRAMS' failed`
+Currently due to build system's restriction build will likely fail if the **path of the source code contains spaces or single quotes**, Refer issue #84 for more info.
