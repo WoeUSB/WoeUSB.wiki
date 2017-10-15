@@ -1,0 +1,16 @@
+Here are some long-term directions WoeUSB may move on.
+
+## NTFS Support
+It is possible to support using NTFS and even exFAT as the target filesystem thanks for the UEFI FS drivers, this overcomes the FAT 4GiB single file size limit, allows Windows image and other files that are over 4GiB.
+
+The implementation may follow Rufus's design.
+
+## Porting to Python
+There is plenty of benefits to port WoeUSB to Python programming language, including but not limited to:
+
+* Cross-platform compatibility
+* Code-reuse
+* Single code base with GUI
+
+## GUID Partition Table Support
+It is possible to support using GUID partition table on target device(although the success chance of booting Windows Installer may vary), this may be useful for target disk which size exceeds 32-bit limit(approx. 2.2TB)
