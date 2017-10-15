@@ -3,3 +3,15 @@ Feel free to add new questions here.
 
 ## The build failed with `/usr/bin/install: target '<fraction of directory name>/debian/<...>' is not a directory` and `Makefile:<lineno.>: recipe for target 'install-binPROGRAMS' failed`
 Currently due to build system's restriction build will likely fail if the **path of the source code contains spaces or single quotes**, Refer issue #84 for more info.
+
+## Why "Woe"?
+For anyone that curious about the usage of "Woe", here's the idea from GNU Coding Standard:
+
+> If you do support Windows, please do not abbreviate it as “win”. 
+> In hacker terminology, calling something a “win” is a form of praise. 
+> You’re free to praise Microsoft Windows on your own if you want, 
+> but please don’t do this in GNU packages. Instead of 
+> abbreviating “Windows” to “win”, you can write it in full or 
+> abbreviate it to “woe” or “w”.
+
+Source: https://www.gnu.org/prep/standards/html_node/System-Portability.html
