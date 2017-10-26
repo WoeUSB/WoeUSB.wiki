@@ -66,3 +66,4 @@ Set `utf8` mount option when mounting the target filesystem.  The fix is in [com
 
 ## Related Resources
 * [Universal online Cyrillic decoder - recover your texts](https://2cyr.com/decode/)
+* [10.4.2. Microsoft: FAT and NTFS filesystems — 10. Operating systems — Programming with Unicode](https://unicodebook.readthedocs.io/operating_systems.html#microsoft-fat-and-ntfs-filesystems)
