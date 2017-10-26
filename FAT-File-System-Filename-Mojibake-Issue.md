@@ -1,4 +1,4 @@
-FAT filesystem suffers from garbled filenames as it is not a Unicode-aware specification(the unicode support is a hack applied on Windows 95 and later versions)
+FAT filesystem suffers from garbled filenames as it is not an Unicode-aware specification(the unicode support is in fact a hack applied on Windows 95 and later versions)
 
 ## What is mojibake?
 Refer the [Wikipedia page](https://en.wikipedia.org/wiki/Mojibake) written by Feigenbaum et. al.:
