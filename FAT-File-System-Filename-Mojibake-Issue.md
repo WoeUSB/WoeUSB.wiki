@@ -41,3 +41,9 @@ UCS-2, which is essentially UTF-16
 
 * Probably a better `iocharset=utf8` implementation
 * **This is probably the only filesystem option that should be specified.**
+
+## Related Issues
+* [Wrong encoding for cyrillic symbols · Issue #135 · slacka/WoeUSB](https://github.com/slacka/WoeUSB/issues/135)
+
+## Related Resources
+* [Universal online Cyrillic decoder - recover your texts](https://2cyr.com/decode/)
