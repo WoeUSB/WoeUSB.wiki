@@ -57,7 +57,9 @@ UCS-2, which is essentially UTF-16
 The mojibake issue is probably due to currently we don't use utf8 option to mount the target filesystem and kernel space filesystem driver by default assumes that the iocharset is `iso8859-1` and erroneously converts the UTF-8 filename passed from userspace to UCS-2 as if it is `iso8859-1`, thus causes the issue.
 
 ## Fix
-Set `utf8` mount option when mounting the target filesystem.
+Set `utf8` mount option when mounting the target filesystem.  The fix is in commit b55291e258f169ed254e9693c8e00eded7bbdac2
+
+![bug fixed screenshot](https://user-images.githubusercontent.com/13408130/32065895-a1586b64-bab0-11e7-8e3f-31eaa36c036c.png)
 
 ## Related Issues
 * [Wrong encoding for cyrillic symbols · Issue #135 · slacka/WoeUSB](https://github.com/slacka/WoeUSB/issues/135)
