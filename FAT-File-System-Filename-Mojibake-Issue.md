@@ -1,4 +1,4 @@
-FAT filesystem suffers from garbled filenames as it is not an Unicode-aware specification(the unicode support is in fact a hack applied on Windows 95 and later versions)
+FAT filesystem suffers from garbled filenames as it is not an Unicode-aware specification(the unicode support is in fact a Microsoft hack applied on Windows 95 and later versions)
 
 ## TL;DR
 Set `utf8=1`(and *ignore* `iocharset` and `codepage`) mount option whenever you want to mount a FAT filesystem, period.
