@@ -10,7 +10,7 @@ Here's a screenshot that depicts this issue:
 ![Issue Reproducing Screenshot](https://user-images.githubusercontent.com/13408130/32019017-5a2a0bec-b9fe-11e7-87e5-ffc13ffb075c.png)
 
 ## Character Encoding Used in Filenames According to FAT Specification
-### Short File Name
+### Short File Name(id. est. 8.3 filename)
 System codepage dependent, for Taiwanese Windows the codepage used is 950, which is practically BIG5
 
 ### Long File Name(LFN)
