@@ -1,0 +1,43 @@
+FAT filesystem suffers from garbled filename as it is not a Unicode-aware specification(the unicode support is a hack applied on Windows 95 and later versions)
+
+## Filename Encoding
+### Short File Name
+System codepage dependent, for Taiwanese Windows the codepage used is 950, which is practically BIG5
+
+### Long File Name(LFN)
+UCS-2, which is essentially UTF-16
+
+## Related Linux FAT Filesystem Mount Options
+### codepage=XXX
+	codepage=###  -- Sets the codepage number for converting to shortname
+		 	characters on FAT filesystem.
+		 	By default, FAT_DEFAULT_CODEPAGE setting is used.
+
+* The proper value is probably depend on the codepage user primary uses, which for Taiwanese users is `950`.  **Due to the fact that we don't use short file name nowadays we shouldn't set it to any value manually**
+* **This shouldn't related to the mojibake issue at all as we now already uses Long File Name(LFN)**, this probably only affects to old systems that only recognize short file names
+
+### iocharset
+	iocharset=<name> -- Character set to use for converting between the
+			encoding is used for user visible filename and 16 bit
+			Unicode characters. Long filenames are stored on disk
+			in Unicode format, but Unix for the most part doesn't
+			know how to deal with Unicode.
+			By default, FAT_DEFAULT_IOCHARSET setting is used.
+
+			There is also an option of doing UTF-8 translations
+			with the utf8 option.
+
+			NOTE: "iocharset=utf8" is not recommended. If unsure,
+			you should consider the following option instead.
+
+* This option only affects to the filename string that kernel passes to the userspace, **we now uses long file name which encoding is Unicode in the first place and is not related to this option**.
+* The proper value is the Linux system's encoding, which is in nowadays only UTF-8, **although we don't set this to utf-8, instead we use the following `utf8` option instead**.  This option's functionality is only for legacy Linux system that don't use UTF-8 as encoding.
+
+### utf8
+	utf8=<bool>   -- UTF-8 is the filesystem safe version of Unicode that
+			is used by the console.  It can be enabled for the
+			filesystem with this option. If 'uni_xlate' gets set,
+			UTF-8 gets disabled.
+
+* Probably a better `iocharset=utf8` implementation
+* **This is probably the only filesystem option that should be specified.**
