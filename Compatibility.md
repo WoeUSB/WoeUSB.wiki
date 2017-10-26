@@ -12,7 +12,7 @@ Namerefs are used to limit use of the global variables, it requires Bash 4.4
 
 ## External Commands Call
 ### Long Option Names
-We uses the long version of command-line options in our command call by default due to it's readability, however older version of the utility may not implement them yet.
+We uses the long version of command-line options in our command call by default due to improve code readability, however older version of the utility may not implement them yet.
 
 ```sh
 rm\
