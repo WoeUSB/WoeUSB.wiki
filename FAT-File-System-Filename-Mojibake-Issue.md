@@ -54,7 +54,7 @@ UCS-2, which is essentially UTF-16
 * **This is probably the only filesystem option that should, and must be specified.**
 
 ## Analysis
-The mojibake issue is probably due to currently we don't use utf8 option to mount the target filesystem and kernel space filesystem driver by default assumes that the iocharset is ASCII and error converts the UTF-8 filename passed from userspace to UCS-2 as if it is ASCII, thus causes the issue.
+The mojibake issue is probably due to currently we don't use utf8 option to mount the target filesystem and kernel space filesystem driver by default assumes that the iocharset is `iso8859-1` and erroneously converts the UTF-8 filename passed from userspace to UCS-2 as if it is `iso8859-1`, thus causes the issue.
 
 ## Fix
 Set `utf8` mount option when mounting the target filesystem.
