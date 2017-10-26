@@ -1,4 +1,4 @@
-FAT filesystem suffers from garbled filename as it is not a Unicode-aware specification(the unicode support is a hack applied on Windows 95 and later versions)
+FAT filesystem suffers from garbled filenames as it is not a Unicode-aware specification(the unicode support is a hack applied on Windows 95 and later versions)
 
 ## Filename Encoding
 ### Short File Name
@@ -30,8 +30,7 @@ UCS-2, which is essentially UTF-16
 			NOTE: "iocharset=utf8" is not recommended. If unsure,
 			you should consider the following option instead.
 
-* This option only affects to the filename string that kernel passes to the userspace, **we now uses long file name which encoding is Unicode in the first place and is not related to this option**.
-* The proper value is the Linux system's encoding, which is in nowadays only UTF-8, **although we don't set this to utf-8, instead we use the following `utf8` option instead**.  This option's functionality is only for legacy Linux system that don't use UTF-8 as encoding.
+This option only affects to the filename string that kernel passes to the userspace.  The proper value is the Linux system's encoding, which is in nowadays only UTF-8, **although we don't set this to utf-8, instead we use the following `utf8` option instead**.  This option's functionality is only for legacy Linux system that don't use UTF-8 as encoding.
 
 ### utf8
 	utf8=<bool>   -- UTF-8 is the filesystem safe version of Unicode that
