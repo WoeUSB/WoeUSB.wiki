@@ -32,4 +32,6 @@ If you prefer GUI, the "stop" button in GNOME Disks can help.
 The EFI bootloader provided by Windows 7 **isn't signed** so it won't be trusted by SecureBoot.  You have to disable SecureBoot to boot this disk
 
 ### My USB failed to boot in PC legacy boot mechanism unless the partition's boot flag is set
-This is NOT WoeUSB's bug but rather the motherboard firmware's bug, the boot flag is only depended by Microsoft bootloaders but not GNU Grub, refer [Legacy boot fail when no primary partition is set bootable\[FIRMWARE BUG\] · Issue #97 · slacka/WoeUSB](https://github.com/slacka/WoeUSB/issues/97) for more info.
+This is NOT WoeUSB's bug but rather the motherboard firmware's bug, the boot flag is only depended by Microsoft bootloaders but not GNU GRUB that WoeUSB uses, refer [Legacy boot fail when no primary partition is set bootable\[FIRMWARE BUG\] · Issue #97 · slacka/WoeUSB](https://github.com/slacka/WoeUSB/issues/97) for more info.
+
+Please do complain to the motherboard manufacturer about this issue.
