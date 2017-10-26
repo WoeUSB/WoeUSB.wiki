@@ -13,7 +13,7 @@ UCS-2, which is essentially UTF-16
 		 	characters on FAT filesystem.
 		 	By default, FAT_DEFAULT_CODEPAGE setting is used.
 
-* The proper value is probably depend on the codepage user primary uses, which for Taiwanese users is `950`.  **Due to the fact that we don't use short file name nowadays we shouldn't set it to any value manually**
+* The proper value is probably depend on the codepage user primary uses, which for Taiwanese users is `950`.  **Due to the fact that we don't use short file name nowadays we shouldn't set it to any value anyway**
 * **This shouldn't related to the mojibake issue at all as we now already uses Long File Name(LFN)**, this probably only affects to old systems that only recognize short file names
 
 ### iocharset
