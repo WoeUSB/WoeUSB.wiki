@@ -20,7 +20,7 @@ System codepage dependent, for Taiwanese Windows the codepage used is 950, which
 UCS-2, which is essentially UTF-16
 
 ## Related Linux FAT Filesystem Mount Options
-### codepage=XXX
+### codepage=###
 	codepage=###  -- Sets the codepage number for converting to shortname
 		 	characters on FAT filesystem.
 		 	By default, FAT_DEFAULT_CODEPAGE setting is used.
@@ -28,7 +28,7 @@ UCS-2, which is essentially UTF-16
 * The proper value is probably depend on the codepage user primary uses, which for Taiwanese users is `950`.  **Due to the fact that we don't use short file name nowadays we shouldn't set it to any value anyway**
 * **This shouldn't related to the mojibake issue at all as we now already uses Long File Name(LFN)**, this probably only affects to old systems that only recognize short file names
 
-### iocharset
+### iocharset=\<name\>
 	iocharset=<name> -- Character set to use for converting between the
 			encoding is used for user visible filename and 16 bit
 			Unicode characters. Long filenames are stored on disk
@@ -44,14 +44,14 @@ UCS-2, which is essentially UTF-16
 
 * This option affects the filename string that kernel passes to and from(?) the userspace.  The proper value is the Linux system's encoding, which is in nowadays only UTF-8, **don't set this to utf-8, use the following `utf8` option instead**.  This option's functionality is only for legacy Linux system that don't use UTF-8 as encoding.
 
-### utf8
+### utf8=\<bool\>
 	utf8=<bool>   -- UTF-8 is the filesystem safe version of Unicode that
 			is used by the console.  It can be enabled for the
 			filesystem with this option. If 'uni_xlate' gets set,
 			UTF-8 gets disabled.
 
 * Probably a better `iocharset=utf8` implementation
-* **This is probably the only filesystem option that should, and must be specified.**
+* **This is probably the only filesystem option that should, and must be specified, with value set to `1`**
 
 ## Analysis
 The mojibake issue is probably due to currently we don't use utf8 option to mount the target filesystem and kernel space filesystem driver by default assumes that the iocharset is `iso8859-1` and erroneously converts the UTF-8 filename passed from userspace to UCS-2 as if it is `iso8859-1`, thus causes the issue.
