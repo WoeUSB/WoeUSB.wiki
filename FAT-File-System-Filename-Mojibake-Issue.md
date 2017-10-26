@@ -5,7 +5,11 @@ Refer the [Wikipedia page](https://en.wikipedia.org/wiki/Mojibake) written by Fe
 
 > Mojibake (文字化け) (IPA: [mod͡ʑibake]; lit. "character transformation"), from the Japanese 文字 (moji) "character" + 化け (bake, pronounced "bah-keh") "transform", is the garbled text that is the result of text being decoded using an unintended character encoding.
 
-## Filename Encoding
+Here's a screenshot that depicts this issue:
+
+![Issue Reproducing Screenshot](https://user-images.githubusercontent.com/13408130/32019017-5a2a0bec-b9fe-11e7-87e5-ffc13ffb075c.png)
+
+## Character Encoding Used in Filenames According to FAT Specification
 ### Short File Name
 System codepage dependent, for Taiwanese Windows the codepage used is 950, which is practically BIG5
 
