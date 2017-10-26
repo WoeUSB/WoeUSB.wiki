@@ -42,7 +42,7 @@ UCS-2, which is essentially UTF-16
 			NOTE: "iocharset=utf8" is not recommended. If unsure,
 			you should consider the following option instead.
 
-* This option affects the filename string that kernel passes to and from(?) the userspace.  The proper value is the Linux system's encoding, which is in nowadays only UTF-8, **although we don't set this to utf-8, instead we use the following `utf8` option instead**.  This option's functionality is only for legacy Linux system that don't use UTF-8 as encoding.
+* This option affects the filename string that kernel passes to and from(?) the userspace.  The proper value is the Linux system's encoding, which is in nowadays only UTF-8, **don't set this to utf-8, use the following `utf8` option instead**.  This option's functionality is only for legacy Linux system that don't use UTF-8 as encoding.
 
 ### utf8
 	utf8=<bool>   -- UTF-8 is the filesystem safe version of Unicode that
