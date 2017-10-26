@@ -35,3 +35,9 @@ The EFI bootloader provided by Windows 7 **isn't signed** so it won't be trusted
 This is NOT WoeUSB's bug but rather the motherboard firmware's bug, the boot flag is only depended by Microsoft bootloaders but not GNU GRUB that WoeUSB uses, refer [Legacy boot fail when no primary partition is set bootable\[FIRMWARE BUG\] · Issue #97 · slacka/WoeUSB](https://github.com/slacka/WoeUSB/issues/97) for more info.
 
 Please do complain to the motherboard manufacturer about this issue.
+
+## Comparison with Other Counterparts
+### Is WoeUSB faster than [Rufus](https://rufus.akeo.ie/)?
+Probably not.  Rufus is quite focused on the performance of installation and that WoeUSB isn't quite efficient in the data copying algorithm.
+
+Feel free to send patches to make WoeUSB faster.
