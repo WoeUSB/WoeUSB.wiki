@@ -39,7 +39,7 @@ UCS-2, which is essentially UTF-16
 			NOTE: "iocharset=utf8" is not recommended. If unsure,
 			you should consider the following option instead.
 
-This option only affects to the filename string that kernel passes to the userspace.  The proper value is the Linux system's encoding, which is in nowadays only UTF-8, **although we don't set this to utf-8, instead we use the following `utf8` option instead**.  This option's functionality is only for legacy Linux system that don't use UTF-8 as encoding.
+* This option affects the filename string that kernel passes to and from(?) the userspace.  The proper value is the Linux system's encoding, which is in nowadays only UTF-8, **although we don't set this to utf-8, instead we use the following `utf8` option instead**.  This option's functionality is only for legacy Linux system that don't use UTF-8 as encoding.
 
 ### utf8
 	utf8=<bool>   -- UTF-8 is the filesystem safe version of Unicode that
@@ -48,7 +48,13 @@ This option only affects to the filename string that kernel passes to the usersp
 			UTF-8 gets disabled.
 
 * Probably a better `iocharset=utf8` implementation
-* **This is probably the only filesystem option that should be specified.**
+* **This is probably the only filesystem option that should, and must be specified.**
+
+## Analysis
+The mojibake issue is probably due to currently we don't use utf8 option to mount the target filesystem and kernel space filesystem driver by default assumes that the iocharset is ASCII and error converts the UTF-8 filename passed from userspace to UCS-2 as if it is ASCII, thus causes the issue.
+
+## Fix
+Set `utf8` mount option when mounting the target filesystem.
 
 ## Related Issues
 * [Wrong encoding for cyrillic symbols · Issue #135 · slacka/WoeUSB](https://github.com/slacka/WoeUSB/issues/135)
