@@ -14,10 +14,10 @@ Here's a screenshot that depicts this issue:
 
 ## Character Encoding Used in Filenames According to FAT Specification
 ### Short File Name(id. est. 8.3 filename)
-System codepage dependent, for Taiwanese Windows the codepage used is 950, which is practically BIG5
+System codepage dependent. For English (US) version of Windows, [code page 437](https://en.wikipedia.org/wiki/Code_page_437) is used; for Chinese (Traditional, Taiwan) version of Windows [code page 950](https://en.wikipedia.org/wiki/Code_page_950) is used, which people refer to as "Big5" nowadays (but technically not the same as code page 950 is a superset of original Big5).
 
 ### Long File Name(LFN)
-UCS-2, which is essentially UTF-16
+UTF-16LE.
 
 ## Related Linux FAT Filesystem Mount Options
 ### codepage=###
