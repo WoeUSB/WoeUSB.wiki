@@ -5,11 +5,13 @@ This page lists all known alternatives/alternative-like of WoeUSB.  As the old C
 * Windows-only
 
 ## [Rufus](https://rufus.akeo.ie)
+* Free<sub>dom</sub> Software
 * Based on D language
 * Windows-only
 * Support using NTFS as target filesystem
 
-## [Etcher](https://etcher.io/) 
+## [Etcher](https://etcher.io/)
+* Free<sub>dom</sub> Software
 * Cross-platform
 * Based on Web technology(Electron)
 * Not compatible with Windows ISO yet as of 2017/9/25
