@@ -14,7 +14,7 @@ For anyone that curious about the usage of "Woe", here's the idea from GNU Codin
 
 Source: https://www.gnu.org/prep/standards/html_node/System-Portability.html
 
-### Does WoeUSB Compatible with Mac OS?
+### Is WoeUSB Compatible with Mac OS?
 **No.**  WoeUSB relies on sysfs filesystem and other feature that only provided by the Linux kernel, so as of now it is not compatible with Mac OS.
 
 ## Building WoeUSB
