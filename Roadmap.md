@@ -19,4 +19,4 @@ There is plenty of benefits to port WoeUSB to Python programming language, inclu
 It is possible to support using GUID partition table on target device(although the success chance of booting Windows Installer may vary), this may be useful for target disk which size exceeds 32-bit limit(approx. 2.2TB)
 
 ## Runtime Compatibility Detection
-Let WoeUSB bail out on detecting known compatibility issues like old bash version or non-Linux operating system kernel
+Let WoeUSB bail out early on detecting known compatibility issues like old bash version or non-Linux operating system kernel before broken at some point without warning.
