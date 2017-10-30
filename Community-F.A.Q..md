@@ -14,8 +14,8 @@ For anyone that curious about the usage of "Woe", here's the idea from GNU Codin
 
 Source: https://www.gnu.org/prep/standards/html_node/System-Portability.html
 
-### Is WoeUSB Compatible with Mac OS?
-**No.**  WoeUSB relies on sysfs filesystem and other feature that only provided by the Linux kernel, so as of now it is not compatible with Mac OS.
+### Is WoeUSB Compatible with Mac OS/MS Windows/DOS/etc.?
+**No.**  WoeUSB relies on sysfs filesystem and other feature that only provided by the Linux kernel, so as of now it is not compatible with non-Linuxes.
 
 ## Building WoeUSB
 ### The build failed with `/usr/bin/install: target '<fraction of directory name>/debian/<...>' is not a directory` and `Makefile:<lineno.>: recipe for target 'install-binPROGRAMS' failed`
