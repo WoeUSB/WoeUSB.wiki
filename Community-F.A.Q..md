@@ -1,5 +1,5 @@
 This is the place where questions and answers (if available) are yet included in the officially distributed F.A.Q..  
-Feel free to add new questions here.
+Feel free to add new questions here, people passing by may help answer it 👍 
 
 ## WoeUSB Itself
 ### Why "Woe"?
