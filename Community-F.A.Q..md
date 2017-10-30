@@ -27,12 +27,14 @@ It probably detaches the entire USB device instead of just unmounting the filesy
 
 If you prefer GUI, the "stop" button in GNOME Disks can help.
 
-## Booting from Built USB
+## USB successfully created but still can't boot
 ### My Windows 7 installation media failed to boot with error regarding to SecureBoot
 The EFI bootloader provided by Windows 7 **isn't signed** so it won't be trusted by SecureBoot.  You have to disable SecureBoot to boot this disk
 
-### My USB failed to boot in PC legacy boot mechanism unless the partition's boot flag is set
-This is NOT WoeUSB's bug but rather the motherboard firmware's bug, the boot flag is only depended by Microsoft bootloaders but not GNU GRUB that WoeUSB uses, refer [Legacy boot fail when no primary partition is set bootable\[FIRMWARE BUG\] · Issue #97 · slacka/WoeUSB](https://github.com/slacka/WoeUSB/issues/97) for more info.
+### My USB is not listed in the boot device selection menu(Legacy PC booting(CSM))
+Some buggy BIOSes will ignore devices with no partition boot flag toggled, please try the `--workaround-bios-boot-flag` option to see if it solves the problem.
+
+Refer [Legacy boot fail when no primary partition is set bootable\[FIRMWARE BUG\] · Issue #97 · slacka/WoeUSB](https://github.com/slacka/WoeUSB/issues/97) for more info.
 
 Please do complain to the motherboard manufacturer about this issue.
 
