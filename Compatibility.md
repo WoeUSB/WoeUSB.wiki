@@ -16,8 +16,7 @@ We uses the long version of command-line options in our command call by default 
 
 ```sh
 rm\
-    --recursive\
-    --force\
+    --recursive
     unneeded-stuffs/
 ```
 
