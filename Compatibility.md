@@ -1,6 +1,8 @@
 ## Operating System Support
 We provide *limited* support to OS releases that hasn't EOL'd, issues about EOL'd system compatibility may be triaged as wont-fix
 
+* [Releases - Ubuntu Wiki](https://wiki.ubuntu.com/Releases)
+
 ## GNU Bash
 WoeUSB uses several relatively-recent features from GNU Bash interpreters scripting language, this is a trade-off of code maintainability and backward compatibility and unfortunately will affect users that uses a slow-paced distribution.  Due to the relatively easiness of building and installing a modern GNU Bash interpreter these compatibility issues might be classified as wont-fix.  The following is the currently-known recent features that require interpreter support and their details:
 
