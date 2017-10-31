@@ -4,13 +4,13 @@ We provide *limited* support to OS releases that hasn't EOL'd, issues about EOL'
 * [Releases - Ubuntu Wiki](https://wiki.ubuntu.com/Releases)
 
 ## GNU Bash
-WoeUSB uses several relatively-recent features from GNU Bash interpreters scripting language, this is a trade-off of code maintainability and backward compatibility and unfortunately will affect users that uses a slow-paced distribution.  Due to the relatively easiness of building and installing a modern GNU Bash interpreter these compatibility issues might be classified as wont-fix.  The following is the currently-known recent features that require interpreter support and their details:
+WoeUSB uses several relatively-recent features from GNU Bash interpreters scripting language, this is a trade-off of code maintainability and backward compatibility and unfortunately will affect users that uses a slow-paced distribution.  Due to the relatively easiness of building and installing a modern GNU Bash interpreter these compatibility issues might be classified as wont-fix.  The following is the currently-known [recent features](http://mywiki.wooledge.org/BashFAQ/061) that require interpreter support and their details:
 
 ### Arrays
-Yep arrays parameter type is used in WoeUSB, so Bash <V4 probably isn't compatible with WoeUSB.
+Requires Bash >V2
 
-### Namerefs
-Namerefs are used to limit use of the global variables, it requires Bash 4.4
+### Indirections (Namerefs)
+Indirections (Namerefs) are used to limit use of the global variables, it requires Bash 4.3
 
 ## External Commands Call
 ### Long Option Names
