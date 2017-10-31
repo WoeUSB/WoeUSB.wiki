@@ -4,6 +4,7 @@ This page lists all known alternatives/alternative-like of WoeUSB.  As the old C
 * GNU/Linux only
 * Based on Bash & WxWidgets(wrapper)
 * Only supports legacy PC booting(as of 2017/10/31)
+* Has official PPA
 
 ## [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool) 
 * By Microsoft
