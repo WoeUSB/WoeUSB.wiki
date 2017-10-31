@@ -1,8 +1,14 @@
 This page lists all known alternatives/alternative-like of WoeUSB.  As the old Chinese saying by Confucius: "三人行，必有我師焉(Three people walking together shall have someone can be served as my mentor)", alternatives shall serve great examples on how we can improve WoeUSB.
 
+## WinUSB (upstream origin branch)
+* GNU/Linux only
+* Based on Bash & WxWidgets(wrapper)
+* Only supports legacy PC booting(as of 2017/10/31)
+
 ## [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool) 
 * By Microsoft
 * Windows-only
+* Free<sub>dom</sub> Software(Though the source code is GPL'd open)
 
 ## [Rufus](https://rufus.akeo.ie)
 * Free<sub>dom</sub> Software
