@@ -15,3 +15,18 @@ This page lists all known alternatives/alternative-like of WoeUSB.  As the old C
 * Cross-platform
 * Based on Web technology(Electron)
 * Not compatible with Windows ISO yet as of 2017/9/25
+
+## [WinUSB - Create Windows bootable USB for multiboot without formatting](https://www.winusb.net/)
+* Windows-only
+* Freeware(?)
+* Support multiboot
+* Support ubuntu/windows exist on the same drive
+* Support non-format creation mode
+* Name collision with the original project
+
+## [MultiSystem](http://liveusb.info/dotclear/index.php?pages/Pr%C3%A9sentation)
+* French site(Application is multi-lingual)
+* Has PPA
+* Free<sub>dom</sub> Software
+* Support multiboot
+* Custom GRUB theme & menu
