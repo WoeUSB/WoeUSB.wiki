@@ -3,8 +3,10 @@ Here are some long-term directions WoeUSB may move on to:
 ## Bash autocompletion
 Implement the [TAB] and [TAB][TAB] magic!
 
-## NTFS / exFAT Support
-It is possible to support using NTFS and even exFAT as the target filesystem thanks for the UEFI FS drivers, this overcomes the FAT 4GiB single file size limit, allows Windows image and other files that are over 4GiB.
+## ~~NTFS / ~~exFAT Support
+UPDATE: We now support NTFS, yay!
+
+It is possible to support using ~~NTFS and ~~even exFAT as the target filesystem thanks for the UEFI FS drivers, this overcomes the FAT 4GiB single file size limit, allows Windows image and other files that are over 4GiB.
 
 The implementation may follow Rufus's design.
 
