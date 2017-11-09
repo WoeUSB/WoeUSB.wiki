@@ -20,6 +20,7 @@ For command output data pattern matching
 Only the parts that's required for legacy PC booting is required
 
 ### [GNU Parted](https://www.gnu.org/software/parted/)
+For creating partition table and partitions in target device
 
 ### [GNU util-linux](https://github.com/karelzak/util-linux)
 * Used `wipefs` utility to clear existing partition table and partition signatures
@@ -31,8 +32,10 @@ For downloading Rufus's UEFI:NTFS partition
 For creating NTFS filesystem in `--device` creation method
 
 ### [P7ZIP](http://p7zip.sourceforge.net/)
+For extracting EFI bootloader from Windows 7 installation media for EFI booting support
 
 ### [Polkit](https://www.freedesktop.org/wiki/Software/polkit/)
+For calling `woeusb` as root from `woeusbgui`
 
 ## Development Dependencies
 T.B.A.
