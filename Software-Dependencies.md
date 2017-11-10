@@ -34,7 +34,7 @@ For creating NTFS filesystem in `--device` creation method
 ### [P7ZIP](http://p7zip.sourceforge.net/)
 For extracting EFI bootloader from Windows 7 installation media for EFI booting support
 
-### [Polkit](https://www.freedesktop.org/wiki/Software/polkit/)
+### [polkit](https://www.freedesktop.org/wiki/Software/polkit/)
 For calling `woeusb` as root from `woeusbgui`
 
 ## Development Dependencies
