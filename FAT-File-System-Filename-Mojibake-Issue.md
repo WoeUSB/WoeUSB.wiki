@@ -4,7 +4,7 @@ FAT filesystem suffers from garbled filenames as it is not an Unicode-aware spec
 Set `utf8=1`(and *ignore* `iocharset` and `codepage`) mount option whenever you want to mount a FAT filesystem, period.
 
 ## What is mojibake?
-Refer the [Wikipedia page](https://en.wikipedia.org/wiki/Mojibake) written by Feigenbaum et. al.:
+Refer the [Wikipedia article](https://en.wikipedia.org/wiki/Mojibake) written by Feigenbaum et. al.:
 
 > Mojibake (文字化け) (IPA: [mod͡ʑibake]; lit. "character transformation"), from the Japanese 文字 (moji) "character" + 化け (bake, pronounced "bah-keh") "transform", is the garbled text that is the result of text being decoded using an unintended character encoding.
 
