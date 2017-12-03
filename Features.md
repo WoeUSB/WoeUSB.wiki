@@ -17,7 +17,7 @@ NOTE: The off state of UEFI Secure Boot is **required** if NTFS isn't supported 
 Filesystem Label is customizable upon bootable device creation in `--device` creation mode, remove the need to rename it afterwards.
 
 ## Advanced Error Detection
-WoeUSB will bail out instantly if problems are detected, and help user to diagnose the problem.
+WoeUSB will bail out instantly if any problems are detected, and help user to diagnose the problem.
 
 
 
