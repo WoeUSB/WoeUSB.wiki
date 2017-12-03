@@ -9,7 +9,8 @@ WoeUSB supports booting the Windows installer from legacy PC firmware a.k.a. BIO
 WoeUSB supports booting the Windows installer from UEFI, the modern PC firmware natively without the need of the Compatibility Support Module(CSM).
 
 ## NTFS Filesystem Support
-WoeUSB supports using NTFS as the storage device's target filesystem and boot from it with Legacy PC/UEFI booting.
+Thanks for the [Rufus](https://rufus.akeo.ie/)'s UEFI:NTFS loader, WoeUSB now supports using NTFS as the storage device's target filesystem and boot from it with Legacy PC/UEFI booting.
 
-NOTE: The off state of UEFI Secure Boot is required if the UEFI firmware doesn't support NTFS itself.
+NOTE: The off state of UEFI Secure Boot is **required** if NTFS isn't supported by the UEFI firmware itself.
+
 
