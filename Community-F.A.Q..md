@@ -19,6 +19,9 @@ There's not much practical reasons for the term choice, it's just the first alte
 ### Is WoeUSB Compatible with Mac OS/MS Windows/DOS/etc.?
 **No.**  WoeUSB relies on sysfs filesystem and other feature that only provided by the Linux kernel, so as of now it is not compatible with non-Linuxes.
 
+### Why Not Just Using `dd` or `cp`?
+Windows Installation Disk Images aren't Hybrid ISOs, thus they won't make USB storage bootable if it is binarily written.
+
 ## Building WoeUSB
 ### The build failed with `/usr/bin/install: target '<fraction of directory name>/debian/<...>' is not a directory` and `Makefile:<lineno.>: recipe for target 'install-binPROGRAMS' failed`
 Currently due to build system's restriction build will likely fail if the **path of the source code contains spaces or single quotes**, Refer issue #84 for more info.
