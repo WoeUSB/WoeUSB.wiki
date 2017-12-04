@@ -7,3 +7,4 @@ Some resources that might be beneficial to WoeUSB's development.
 * [GNU Coding Standards](http://www.gnu.org/prep/standards)
 * [WorkingGroups/KernelArchived/Projects/FlashCardSurvey - Linaro Wiki](https://wiki.linaro.org/WorkingGroups/KernelArchived/Projects/FlashCardSurvey?highlight=%28FlashCardSurvey%29)
 * [Optimizing Linux with cheap flash drives \[LWN.net\]](https://lwn.net/Articles/428584/)
+* [Argbash: Bash argument parsing made easy](https://argbash.io)
