@@ -19,6 +19,8 @@ There's not much practical reasons for the term choice, it's just the first alte
 ### Is WoeUSB Compatible with Mac OS/MS Windows/DOS/etc.?
 **No.**  WoeUSB relies on sysfs filesystem and other feature that only provided by the Linux kernel, so as of now it is not compatible with non-Linuxes.
 
+You're free to run WoeUSB in a Linux virtual machine, or a live system, as of now platform portability of WoeUSB is a low priority and may probably never happen.
+
 ### Why Not Just Using `dd` or `cp`?
 Windows Installation Disk Images aren't Hybrid ISOs, thus they won't make USB storage bootable if it is binarily written.
 
