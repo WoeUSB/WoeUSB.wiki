@@ -18,6 +18,8 @@ Feel free to add your's, even if the reaction is from a less known blog/tweet/pl
 * [too much pain 在 Twitter："不作死就不会死，把ESP分区里的启动文件全删了，win10和archlinux全启动不了，借助安装了grub的u盘启动修复了archlinux，然后woeusb制作win10的启动盘，然后u盘启动用diskpart标记esp分区，cd这个分区，bootrec /fixboot提示… https://t.co/K2VpTcCo8Y"](https://twitter.com/john_emacs/status/941120237453295617) (in Chinese)
 * [M🌐F🌐Q 在 Twitter："@AnHonestNobody @Circlesea7 rufus works fine also at least on linux, I use WoeUSB (fork of WinUSB) https://t.co/aanWWN40ty it works"](https://twitter.com/MoFoQ/status/941057738846752771)
 * [Quad 在 Twitter："It's ridiculous how hard it is to make a Windows 10 USB installer from a Linux machine. Unetbootin fails, WoeUSB doesn't work"](https://twitter.com/Kuwaddo/status/915559875870064641)
+* [monkehfu 在 Twitter："How to install Win10 on a HP Stream. 1. Install Linux Mint 2. Install WoeUSB 3. Format USB key to Ext4 4. Copy Win10 iso to mint..."](https://twitter.com/alantyla/status/927227836557008896)
+* [Affan Hafizan 在 Twitter："When creating bootable USB for Windows from Ubuntu, WinUSB is too old, UnetBootin is just weird, But there is a working fork called WoeUSB."](https://twitter.com/affanhafizan/status/926829396521992192)
 
 ## Miscellaneous
 * [S10E15 – Numberless Thoughtless Goldfish | Ubuntu Podcast](https://ubuntupodcast.org/2017/06/16/s10e15-numberless-thoughtless-goldfish/)
