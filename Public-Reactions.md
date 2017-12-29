@@ -14,6 +14,7 @@ Feel free to add your's, even if the reaction is from a less known blog/tweet/pl
 * [Membuat Bootable Windows USB di Linux dengan WoeUSB ~ Bloggwe's blog](https://my-bloggwe.blogspot.tw/2017/09/membuat-bootable-windows-usb-di-linux.html)
 * [WoeUSB: Bootbarer Windows USB-Stick in Linux erstellen | Borns IT- und Windows-Blog](https://www.borncity.com/blog/2017/06/16/woeusb-bootbarer-windows-usb-stick-in-linux-erstellen/)
 * [WoeUSB: Una app para Linux que te permite crear unidades bootables de Windows](http://noticiasseguridad.com/seguridad-informatica/woeusb-una-app-para-linux-que-te-permite-crear-unidades-bootables-de-windows/)
+* [WoeUSB: Εφαρμογή δημιουργίας Bootable Windows USB μέσα από Linux – Cerebrux](https://cerebrux.net/2017/09/02/woeusb-%ce%b5%cf%86%ce%b1%cf%81%ce%bc%ce%bf%ce%b3%ce%ae-%ce%b4%ce%b7%ce%bc%ce%b9%ce%bf%cf%85%cf%81%ce%b3%ce%af%ce%b1%cf%82-bootable-windows-usb-%ce%bc%ce%ad%cf%83%ce%b1-%ce%b1%cf%80%cf%8c-linux/)
 
 ## Social Media
 * [too much pain 在 Twitter："不作死就不会死，把ESP分区里的启动文件全删了，win10和archlinux全启动不了，借助安装了grub的u盘启动修复了archlinux，然后woeusb制作win10的启动盘，然后u盘启动用diskpart标记esp分区，cd这个分区，bootrec /fixboot提示… https://t.co/K2VpTcCo8Y"](https://twitter.com/john_emacs/status/941120237453295617) (in Chinese)
