@@ -23,6 +23,7 @@ Feel free to add your's, even if the reaction is from a less known blog/tweet/pl
 * [Quad 在 Twitter："It's ridiculous how hard it is to make a Windows 10 USB installer from a Linux machine. Unetbootin fails, WoeUSB doesn't work"](https://twitter.com/Kuwaddo/status/915559875870064641)
 * [monkehfu 在 Twitter："How to install Win10 on a HP Stream. 1. Install Linux Mint 2. Install WoeUSB 3. Format USB key to Ext4 4. Copy Win10 iso to mint..."](https://twitter.com/alantyla/status/927227836557008896)
 * [Affan Hafizan 在 Twitter："When creating bootable USB for Windows from Ubuntu, WinUSB is too old, UnetBootin is just weird, But there is a working fork called WoeUSB."](https://twitter.com/affanhafizan/status/926829396521992192)
+* [Ubuntu VN - Facebook](https://www.facebook.com/ubuntuvietnam/posts/1111548422278668)
 
 ## Miscellaneous
 * [S10E15 – Numberless Thoughtless Goldfish | Ubuntu Podcast](https://ubuntupodcast.org/2017/06/16/s10e15-numberless-thoughtless-goldfish/)
