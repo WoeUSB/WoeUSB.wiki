@@ -13,7 +13,9 @@ WoeUSB supports booting the Windows installer from UEFI, the modern PC firmware 
 ## NTFS Filesystem Support
 Thanks for the [Rufus](https://rufus.akeo.ie/)'s UEFI:NTFS loader, WoeUSB now supports using NTFS as the storage device's target filesystem and boot from it with Legacy PC/UEFI booting.
 
-NOTE: The off state of UEFI Secure Boot is **required** if NTFS isn't supported by the UEFI firmware itself.  [Blame Microsoft.](https://github.com/pbatard/uefi-ntfs#limitations)
+**NOTE:** The OFF/DISABLED/UNSUPPORTED state of Secure Boot is **required** if NTFS isn't supported by the UEFI firmware itself.  [Blame Microsoft.](https://github.com/pbatard/uefi-ntfs#limitations)
+
+**NOTE:** Internet access is required, the UEFI:NTFS loader will be downloaded in runtime.
 
 ## Customizable Target Filesystem Label
 Filesystem Label is customizable upon bootable device creation in `--device` creation mode, remove the need to rename it afterwards.
