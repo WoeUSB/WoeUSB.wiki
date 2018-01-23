@@ -6,3 +6,6 @@ In FAT32 filesystem, file size is stored as a 32-bit integer value ranging from 
 The solution is to use a filesystem that supports bigger single file size limit and is also supported by Windows installer, which limits the choices to NTFS, exFAT, and other if any, while at the same time it is supported to be booted from legacy PC BIOS and UEFI.  Rufus's author has implemented an UEFI NTFS driver that can make using NTFS target partition's filesystem possible.
 
 Refer [issue #144](https://github.com/slacka/WoeUSB/issues/144) for more info
+
+## Intepreter(`bash`) Support Limitations
+WoeUSB requires several capabilities that are not available in the old versions of GNU Bash, refer the [Compatibility](https://github.com/slacka/WoeUSB/wiki/Compatibility#gnu-bash) page for more info.
