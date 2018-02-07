@@ -1,5 +1,8 @@
 Here are some long-term directions WoeUSB may move on to:
 
+## Snap/Flatpak packages
+Implement Snap/Flatpak support will ease the application installation difficulty by provide all the libraries needed by runtime in the package.
+
 ## Bash autocompletion
 Implement the [TAB] and [TAB][TAB] magic!
 
