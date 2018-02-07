@@ -10,6 +10,8 @@ It is possible to support using <del>NTFS and </del>even exFAT as the target fil
 
 The implementation may follow Rufus's design.
 
+WARNING: The I/O performance will be severely degraded on slow USB storages when using NTFS as target filesystem due to the difference in filesystem design
+
 ## Porting to Python
 There is plenty of benefits to port WoeUSB to Python programming language, including but not limited to:
 
