@@ -1,6 +1,6 @@
 Here are some long-term directions WoeUSB may move on to:
 
-## Snap/Flatpak packages
+## Snap/Flatpak/Appimage packages
 Implement Snap/Flatpak support will ease the application installation difficulty by provide all the libraries needed by runtime in the package.
 
 ## Bash autocompletion
@@ -13,7 +13,7 @@ It is possible to support using <del>NTFS and </del>even exFAT as the target fil
 
 The implementation may follow Rufus's design.
 
-WARNING: The I/O performance will be severely degraded on slow USB storages when using NTFS as target filesystem due to the difference in filesystem design
+WARNING: The I/O performance will be severely degraded on slow USB storages when using NTFS as target filesystem due to the difference in filesystem design and poor performance NTFS-3G driver
 
 ## Porting to Python
 There is plenty of benefits to port WoeUSB to Python programming language, including but not limited to:
