@@ -1,5 +1,5 @@
 ## Operating System Support
-We provide *limited* support to OS releases that hasn't EOL'd, issues about EOL'd system compatibility may be triaged as wont-fix
+We provide *limited* support to OS releases that hasn't EOL'd, issues about EOL'd systems' compatibility may be triaged as wont-fix
 
 * [Releases - Ubuntu Wiki](https://wiki.ubuntu.com/Releases)
 
