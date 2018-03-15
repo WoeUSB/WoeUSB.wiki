@@ -10,7 +10,12 @@ This list is supposed to be sorted alphabetically.
 * Based on Web technology(Electron)
 * Not compatible with Windows ISO yet as of 2017/9/25
 
-## [mkusb]
+## [mkusb - tool to create boot drives](https://help.ubuntu.com/community/mkusb)
+* Free<sub>dom</sub> Software
+* Based on GNU Bash script
+* With GUI(based on Zenity)
+* Also support proparing bootable GNU+Linux drive
+* Claimed to support Windows installation driver preparation since v12, though the implementation is somehow strange in contrast with WoeUSB's direct approach.
 
 ## [MultiSystem](http://liveusb.info/dotclear/index.php?pages/Pr%C3%A9sentation)
 * French site(Application is multi-lingual)
