@@ -5,7 +5,7 @@ The following is the software that is required for WoeUSB's runtime operation:
 For creating FAT filesystem in `--device` creation method
 
 ### [GNU Bash](https://www.gnu.org/software/bash/)
-The interpreter for the core program
+The interpreter for the core program, refer [Compatibility](https://github.com/slacka/WoeUSB/wiki/Compatibility#gnu-bash) page for further requirements.
 
 ### [GNU Core Utilities(Coreutils)](https://www.gnu.org/software/coreutils/coreutils.html)
 Core shell functionalities.
