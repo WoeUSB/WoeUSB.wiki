@@ -6,6 +6,7 @@ For making a USB storage device to be magically boot in a computer
 * [Make a bootable Windows USB from Linux · One Transistor](https://onetransistor.blogspot.tw/2014/09/make-bootable-windows-usb-from-ubuntu.html)
 * [WorkingGroups/KernelArchived/Projects/FlashCardSurvey - Linaro Wiki](https://wiki.linaro.org/WorkingGroups/KernelArchived/Projects/FlashCardSurvey?highlight=%28FlashCardSurvey%29)
 * [Optimizing Linux with cheap flash drives \[LWN.net\]](https://lwn.net/Articles/428584/)
+* [BIOS Boot Specification (Version 1.01, 11 January 1996)](https://acpica.org/sites/acpica/files/specsbbs101.pdf)
 
 ## Build System ##
 For turning the source code into runnable software
