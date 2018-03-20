@@ -3,7 +3,7 @@ Feel free to add new questions here, people passing by may help answering it �
 
 ## WoeUSB Itself
 ### Why "Woe"?
-For anyone that curious about the usage of "Woe", here's the idea from GNU Coding Standard:
+For anyone that curious about the usage of "Woe", here's the idea from the GNU Coding Standard:
 
 > If you do support Windows, please do not abbreviate it as “win”. 
 > In hacker terminology, calling something a “win” is a form of praise. 
