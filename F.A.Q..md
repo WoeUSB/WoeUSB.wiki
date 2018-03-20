@@ -34,15 +34,6 @@ It probably detaches the *entire* USB device instead of just unmounting the file
 
 If you prefer GUI, the "stop" button in GNOME Disks can help.
 
-### My Device Won't Boot because the Boot/Active Flag is not Set
-**This is NOT WoeUSB's bug but your PC's motherboard's firmware's bug**, the BIOS specification never instructs the firmware to check the boot flag and GNU GRUB doesn't rely on it to boot as well.
-
-Refer [BIOS - Wikipedia](https://en.wikipedia.org/wiki/BIOS):
-
-> Note well that the BIOS does not interpret or process the contents of the boot sector other than to possibly check for the boot sector signature in the last two bytes; all interpretation of data structures like MBR partition tables and so-called BIOS Parameter Blocks is done by the boot program in the boot sector itself or by other programs loaded through the boot process and is beyond the scope of BIOS. Nothing about BIOS predicates these data structures or impedes their replacement or improvement.
-
-An workaround option(`--workaround-bios-boot-flag`) as been implemented to `woeusb` to make these buggy firmware happy, *this is NOT enabled by default to let the users know their firmware is buggy and should complain to the OEMs that ship them*.
-
 ## USB successfully created but still can't boot
 ### My Windows 7 installation media failed to boot with error regarding to SecureBoot
 The EFI bootloader provided by Windows 7 **isn't signed** so it won't be trusted by SecureBoot.  You have to disable SecureBoot to boot this disk
@@ -53,6 +44,15 @@ Some buggy BIOSes will ignore devices with no partition boot flag toggled, pleas
 Refer [Legacy boot fail when no primary partition is set bootable\[FIRMWARE BUG\] · Issue #97 · slacka/WoeUSB](https://github.com/slacka/WoeUSB/issues/97) for more info.
 
 Please do complain to the motherboard manufacturer about this issue.
+
+### My Device Won't Boot because the Boot/Active Flag is not Set
+**This is NOT WoeUSB's bug but your PC's motherboard's firmware's bug**, the BIOS specification never instructs the firmware to check the boot flag and GNU GRUB doesn't rely on it to boot as well.
+
+Refer [BIOS - Wikipedia](https://en.wikipedia.org/wiki/BIOS):
+
+> Note well that the BIOS does not interpret or process the contents of the boot sector other than to possibly check for the boot sector signature in the last two bytes; all interpretation of data structures like MBR partition tables and so-called BIOS Parameter Blocks is done by the boot program in the boot sector itself or by other programs loaded through the boot process and is beyond the scope of BIOS. Nothing about BIOS predicates these data structures or impedes their replacement or improvement.
+
+An workaround option(`--workaround-bios-boot-flag`) as been implemented to `woeusb` to make these buggy firmware happy, *this is NOT enabled by default to let the users know their firmware is buggy and should complain to the OEMs that ship them*.
 
 ## Comparison with Other Counterparts
 ### Is WoeUSB faster than [Rufus](https://rufus.akeo.ie/)?
