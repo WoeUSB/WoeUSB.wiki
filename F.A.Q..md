@@ -45,7 +45,7 @@ Refer [Legacy boot fail when no primary partition is set bootable\[FIRMWARE BUG\
 
 Please do complain to the motherboard manufacturer about this issue.
 
-### My Device Won't Boot because the Boot/Active Flag is not Set
+### My Device Won't Boot because the Boot/Active Flag is Not Set by WoeUSB
 **This is NOT WoeUSB's bug but your PC's motherboard's firmware's bug**, the BIOS specification never instructs the firmware to check the boot flag and GNU GRUB doesn't rely on it to boot as well.
 
 Refer [BIOS - Wikipedia](https://en.wikipedia.org/wiki/BIOS):
