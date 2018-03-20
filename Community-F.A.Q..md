@@ -22,7 +22,7 @@ There's not much practical reasons for the term choice, it's just the first alte
 You're free to run WoeUSB in a Linux virtual machine, or a live system, as of now platform portability of WoeUSB is a low priority and may probably never happen.
 
 ### Why Not Just Using `dd` or `cp`?
-Windows Installation Disk Images aren't Hybrid ISOs, thus they won't make USB storage bootable if it is rawly-written.
+**Windows Installation Disk Images aren't Hybrid ISOs**, thus they won't make USB storage bootable if it is rawly-written.
 
 ## Building WoeUSB
 ### The build failed with `/usr/bin/install: target '<fraction of directory name>/debian/<...>' is not a directory` and `Makefile:<lineno.>: recipe for target 'install-binPROGRAMS' failed`
