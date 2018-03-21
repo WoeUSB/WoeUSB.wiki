@@ -8,6 +8,7 @@ For making a USB storage device to be magically boot in a computer
 * [Optimizing Linux with cheap flash drives \[LWN.net\]](https://lwn.net/Articles/428584/)
 * [BIOS Boot Specification (Version 1.01, 11 January 1996)](https://acpica.org/sites/acpica/files/specsbbs101.pdf)
 * [UEFI Specification Version 2.7 (Errata A)](http://www.uefi.org/sites/default/files/resources/UEFI%20Spec%202_7_A%20Sept%206.pdf) ([might be updated](http://www.uefi.org/specifications))
+* [Boot process overview - BIOS Systems - Syslinux - ArchWiki](https://wiki.archlinux.org/index.php/syslinux#Boot_process_overview)
 
 ## Build System ##
 For turning the source code into runnable software
