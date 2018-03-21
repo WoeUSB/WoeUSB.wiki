@@ -36,7 +36,7 @@ And its friends like Ubuntu, Linux Mint and hundreds of others
 * [Guide for Debian Maintainers](https://www.debian.org/doc/manuals/debmake-doc) (Recommended)
 * [Debian Policy Manual](https://www.debian.org/doc/debian-policy/)
 * [Debian Developer's Reference](https://www.debian.org/doc/manuals/developers-reference/)
-* [Debian 新維護人員手冊](https://www.debian.org/doc/manuals/maint-guide/)
+* [Debian New Maintainers' Guide](https://www.debian.org/doc/manuals/maint-guide/)
 
 ### Snaps ###
 A software distribution technology that enables frustration-less installation regarding with runtime dependencies.
