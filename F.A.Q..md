@@ -28,6 +28,9 @@ You're free to run WoeUSB in a Linux virtual machine, or a live system, as of no
 ### The build failed with `/usr/bin/install: target '<fraction of directory name>/debian/<...>' is not a directory` and `Makefile:<lineno.>: recipe for target 'install-binPROGRAMS' failed`
 Currently due to build system's restriction build will likely fail if the **path of the source code contains spaces or single quotes**, Refer issue #84 for more info.
 
+### The build failed with `mk-build-deps: warning: debian/changelog(l1): version '@@WOEUSB_VERSION@@' is invalid: version number does not start with digit`
+You haven't properly set the application version, refer https://github.com/slacka/WoeUSB#setting-the-application-version-string for more info.
+
 ## Preparing Bootable Microsoft Windows(R) Media
 ### Why does WoeUSB can't find my external usb drive after I use the "eject" button in FileManager etc. to unmount its filesystems?
 It probably detaches the *entire* USB device instead of just unmounting the filesystems, use `umount /dev/sdXN` command(requires root access) or `udisksctl unmount --block-device /dev/sdXN` command in terminal instead.
