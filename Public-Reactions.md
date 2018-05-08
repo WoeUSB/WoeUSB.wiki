@@ -29,3 +29,5 @@ Feel free to add your's, even if the reaction is from a less known blog/tweet/pl
 * [S10E15 – Numberless Thoughtless Goldfish | Ubuntu Podcast](https://ubuntupodcast.org/2017/06/16/s10e15-numberless-thoughtless-goldfish/)
 * [woeusb command man page | ManKier](https://www.mankier.com/1/woeusb)
 * [Créer une clé USB bootable de Windows 10 sous Ubuntu Linux - YouTube](https://www.youtube.com/watch?v=I0a7-RMxl_s)
+* WoeUSB is featured as one of the alternatives to burn Windows image on Etcher  
+  ![screenshot](https://i.imgur.com/7SOPq4f.png)
