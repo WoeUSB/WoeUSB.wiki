@@ -14,7 +14,7 @@ For anyone that curious about the usage of "Woe", here's the idea from the GNU C
 
 Source: https://www.gnu.org/prep/standards/html_node/System-Portability.html
 
-There's not much practical reasons for the term choice, it's just the first alternative that come in my(@Lin-Buo-Ren) mind as I read that passage a while ago.  So it's pretty much left free for imagination ;).
+Aside from that there's not much practical reasons for the term choice, it's just the first alternative that come in my(@Lin-Buo-Ren) mind as I read that passage a while ago.  So it's pretty much left free for imagination ;).
 
 ### Is WoeUSB Compatible with Mac OS/MS Windows/DOS/etc.?
 **No.**  WoeUSB relies on sysfs filesystem and other features that only provided by the Linux kernel, so as of now it is not compatible with non-Linuxes.
