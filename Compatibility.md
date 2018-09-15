@@ -10,10 +10,12 @@ WoeUSB uses several relatively-recent features from GNU Bash interpreters script
 Requires Bash >V2
 
 ### Associative Arrays
-Requires Bash 4.0
+* Introduced in Bash 4.0
+* `test -v 'array[element]'` (bug fix) introduced in **Bash 4.3**.
 
 ### Indirections (Namerefs)
-Indirections (Namerefs) are used to limit the use of the global variables, it requires **Bash 4.3**
+* Indirections (Namerefs) are used to limit the use of the global variables, it requires **Bash 4.3**
+* `declare/typeset -n` and associated changes to `${!ref}` and `for..in` requires **Bash 4.3**
 
 ## External Commands Call
 ### Long Option Names
