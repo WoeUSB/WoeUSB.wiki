@@ -7,7 +7,9 @@ The solution is to use a target filesystem that supports bigger single file size
 
 Rufus's author has implemented a UEFI NTFS driver, and since WoeUSB v3.0.0 it is possible to use NTFS as the target filesystem by using the `--target-filesystem` command-line option:
 
-    woeusb --target-filesystem NTFS --device Win10_1809Oct_EnglishInternational_x64.iso /dev/sdX
+    woeusb \
+        --target-filesystem NTFS \
+        --device Win10_1809Oct_EnglishInternational_x64.iso /dev/sdX
 
 Refer [issue #144](https://github.com/slacka/WoeUSB/issues/144) for more info
 
