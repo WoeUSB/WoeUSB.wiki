@@ -19,11 +19,19 @@ Requires Bash >V2
 
 ## External Commands Call
 ### Long Option Names
-We use the long version of command-line options in our command call by default due to improving code readability, however, older version of the utility may not implement them yet.
+We prefer long version of command-line options in our external command calls by default due to better code readability, however, older version of the utility may not implement them yet.  For example:
 
-```sh
-rm\
+```shell
+rm \
     --recursive
+    unneeded-stuffs/
+```
+
+may not be supported in contrast of:
+
+```shell
+rm \
+    -r
     unneeded-stuffs/
 ```
 
