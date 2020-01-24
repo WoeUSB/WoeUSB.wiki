@@ -4,7 +4,7 @@ We provide *limited* support to OS releases that hasn't EOL'd, issues about EOL'
 * [Releases - Ubuntu Wiki](https://wiki.ubuntu.com/Releases)
 
 ## GNU Bash
-WoeUSB uses several relatively-recent features from GNU Bash interpreters scripting language, this is a trade-off of code maintainability and backward compatibility and unfortunately will affect users that use a slow-paced distribution.  Due to the relative easiness of building and installing a modern GNU Bash interpreter these compatibility issues might be classified as wont-fix.  The following is the currently-known [recent features](http://mywiki.wooledge.org/BashFAQ/061) that require interpreter support and their details:
+WoeUSB uses several relatively-recent features from GNU Bash scripting language, this is a trade-off of code maintainability and backward compatibility and unfortunately will affect slow-paced distribution users.  Due to the relative easiness of building and installing a modern GNU Bash interpreter these compatibility issues might be classified as wont-fix.  The following is the currently-known [recent features](http://mywiki.wooledge.org/BashFAQ/061) that require interpreter support and their details:
 
 ### Arrays
 Requires Bash >V2
