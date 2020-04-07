@@ -30,6 +30,12 @@ This list is supposed to be sorted alphabetically.
 * Windows-only
 * Support using NTFS as target filesystem
 
+## [WinToUsbLinux](https://gitlab.com/vaared/wintousblinux)
+* Free<sub>as in freedom</sub> Software
+* Based on Bash scripting language as well
+* Support >4GiB source image with FAT filesystem through image splitting via Wimlib
+* Without NTFS filesystem support as of 2020/4/7 (but who cares if FAT is much capable?)
+
 ## [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool) 
 * By Microsoft
 * Windows-only
