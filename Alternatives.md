@@ -4,6 +4,14 @@ Data source: [WoeUSB Alternatives and Similar Software - AlternativeTo.net](http
 
 This list is supposed to be sorted alphabetically.
 
+## [bootiso](https://github.com/jsamr/bootiso)
+* Free<sub>dom</sub> Software
+* GNU/Linux only
+* Written in Bash
+* Supports Windows 7 64-bit and later.
+* FAT32-only ([#45](https://github.com/jsamr/bootiso/issues/45))
+* Doesn't support 32-bit Windows XP/Vista/7 ([#25](https://github.com/jsamr/bootiso/issues/25))
+
 ## [Etcher](https://etcher.io/)
 * Free<sub>dom</sub> Software
 * Cross-platform
