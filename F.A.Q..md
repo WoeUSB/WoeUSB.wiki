@@ -37,6 +37,10 @@ It probably detaches the *entire* USB device instead of just unmounting the file
 
 If you prefer GUI, the "stop" button in the GNOME "Disks" application can help.
 
+### Why does my system become unresponsive(/music playback becomes choppy) during the file copy process?
+
+This is due to a kernel bug, refer [cp - Why is my PC freezing while I'm copying a file to a pendrive? - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/107703/why-is-my-pc-freezing-while-im-copying-a-file-to-a-pendrive) for possible workaround.
+
 ## USB successfully created but still can't boot
 ### My Windows 7 installation media failed to boot with error regarding to SecureBoot
 The EFI bootloader provided by Windows 7 **isn't signed** so it won't be trusted by SecureBoot.  You have to disable SecureBoot to boot this disk
