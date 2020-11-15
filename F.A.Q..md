@@ -31,7 +31,7 @@ Currently due to build system's restriction build will likely fail if the **path
 ### The build failed with `mk-build-deps: warning: debian/changelog(l1): version '@@WOEUSB_VERSION@@' is invalid: version number does not start with digit`
 You haven't properly set the application version, refer https://github.com/slacka/WoeUSB#setting-the-application-version-string for more info.
 
-## Preparing Bootable Microsoft Windows(R) Media
+## Using WoeUSB
 ### Why does WoeUSB can't find my external usb drive after I use the "eject" button in FileManager etc. to unmount its filesystems?
 It probably detaches the *entire* USB device instead of just unmounting the filesystems, use `umount /dev/sdXN` command(requires root access) or `udisksctl unmount --block-device /dev/sdXN` command in terminal instead.
 
