@@ -1,1 +1,0 @@
-This page has been moved to [F.A.Q. · slacka/WoeUSB Wiki](https://github.com/slacka/WoeUSB/wiki/F.A.Q.) as we no longer distinguish the developers and community, since we all are in the community anyway ;)
