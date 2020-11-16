@@ -73,3 +73,9 @@ An workaround option(`--workaround-bios-boot-flag`) as been implemented to `woeu
 Probably not.  Rufus is quite focused on the performance of installation and that WoeUSB isn't quite efficient in the data copying algorithm.
 
 Feel free to send patches to make WoeUSB faster.
+
+## About the development
+
+### What USB storage product do you use in developing WoeUSB
+
+I use [Transcend JetFlash 790 Series](https://us.transcend-info.com/Products/No-610) 64GB model for most of the testing due to its cheap price and (to a degree) honesty in showing its read & write speeds on the packaging
