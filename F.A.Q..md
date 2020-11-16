@@ -34,6 +34,20 @@ If you prefer GUI, the "stop" button in the GNOME "Disks" application can help.
 
 This is due to a kernel bug, refer [cp - Why is my PC freezing while I'm copying a file to a pendrive? - Unix & Linux Stack Exchange](https://unix.stackexchange.com/questions/107703/why-is-my-pc-freezing-while-im-copying-a-file-to-a-pendrive) for possible workaround.
 
+### Why does the drive preparation took so long when the --target-filesystem is set to NTFS?
+
+Due to the filesystem design and the poor I/O performance of cheap USB keys, it will take an absurdly long time to prepare the drive (especially the `Installing for i386-pc platform.` part).  Please allow at most 2 hours before bailing out.
+
+Time reference: For Transcend 790 Series 64GB it took:
+
+```
+real    22m6.645s
+user    0m5.357s
+sys     0m13.903s
+```
+
+Most of the time is used to wait for the I/O operation to finish, instead of actually doing stuff.
+
 ## USB successfully created but still can't boot
 ### My Windows 7 installation media failed to boot with error regarding to SecureBoot
 The EFI bootloader provided by Windows 7 **isn't signed** so it won't be trusted by SecureBoot.  You have to disable SecureBoot to boot this disk
