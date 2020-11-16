@@ -16,15 +16,15 @@ Source: https://www.gnu.org/prep/standards/html_node/System-Portability.html
 
 Aside from that there's not much practical reasons for the term choice, it's just the first alternative that come in my(@Lin-Buo-Ren) mind as I read that passage a while ago.  So it's pretty much left free for imagination ;).
 
-### Is WoeUSB Compatible with Mac OS/MS Windows/DOS/etc.?
+### Is WoeUSB compatible with Mac OS/MS Windows/DOS/etc.?
 **No.**  WoeUSB relies on sysfs filesystem and other features that only provided by the Linux kernel, so as of now it is not compatible with non-Linuxes.
 
 You're free to run WoeUSB in a Linux virtual machine, or a live system, as of now platform portability of WoeUSB is a low priority and may probably never happen.
 
-### Why Not Just Using `dd` or `cp`?
+### Why not just using `dd` or `cp`?
 **Windows Installation Disk Images aren't Hybrid ISOs**, thus they won't make USB storage bootable if it is rawly-written.
 
-## Building WoeUSB
+## Building woeUSB
 ### The build failed with `/usr/bin/install: target '<fraction of directory name>/debian/<...>' is not a directory` and `Makefile:<lineno.>: recipe for target 'install-binPROGRAMS' failed`
 Currently due to build system's restriction build will likely fail if the **path of the source code contains spaces or single quotes**, Refer issue #84 for more info.
 
