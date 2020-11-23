@@ -38,6 +38,10 @@ This list is supposed to be sorted alphabetically.
 * Windows-only
 * Support using NTFS as target filesystem
 
+## [Ventoy](https://www.ventoy.net)
+* Free<sub>as in freedom</sub> Software
+* Support boot from ISOs directly
+
 ## [WinToUsbLinux](https://gitlab.com/vaared/wintousblinux)
 * Free<sub>as in freedom</sub> Software
 * Based on Bash scripting language as well
