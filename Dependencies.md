@@ -19,3 +19,12 @@ sudo apt install \
     util-linux \
     wget
 ```
+
+## CentOS 7
+
+CentOS 7 ships the 4.2 version of the Bash script interpreter, which is not compatible with WoeUSB.  Install/upgrade to a newer Bash to workaround this problem.
+
+```
+sudo yum install \
+    # T.B.A.
+```
