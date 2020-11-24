@@ -1,0 +1,1 @@
+The Dependencies/* section documents distro-specific details regarding [WoeUSB's software dependencies](https://github.com/WoeUSB/WoeUSB), feel free to add a new page if your distro isn't listed.
