@@ -1,1 +1,21 @@
-The Dependencies/* section documents distro-specific details regarding [WoeUSB's software dependencies](https://github.com/WoeUSB/WoeUSB), feel free to add a new page if your distro isn't listed.
+The page documents distro-specific details regarding [WoeUSB's software dependencies](https://github.com/WoeUSB/WoeUSB), feel free to add a new section if your distro isn't listed.
+
+## Ubuntu
+
+This section documents how to install [WoeUSB software dependencies](https://github.com/WoeUSB/WoeUSB#dependencies) on a recent Ubuntu operating system.
+
+```command
+sudo apt install \
+    bash \
+    dosfstools \
+    findutils \
+    grep \
+    gawk \
+    grub-common \
+    grub-pc-bin \
+    ntfs-3g \
+    p7zip-full \
+    parted \
+    util-linux \
+    wget
+```
