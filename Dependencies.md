@@ -1,5 +1,7 @@
 The page documents distro-specific details regarding [WoeUSB's software dependencies](https://github.com/WoeUSB/WoeUSB), feel free to add a new section if your distro isn't listed.
 
+You may also add sections specific to a certain release of a certain OS distribution if it requires release-specific instructions.
+
 ## Ubuntu
 
 This section documents how to install [WoeUSB software dependencies](https://github.com/WoeUSB/WoeUSB#dependencies) on a recent Ubuntu operating system.
