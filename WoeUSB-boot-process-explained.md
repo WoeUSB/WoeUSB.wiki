@@ -50,7 +50,7 @@ Note that the UEFI mainboard firmware treats internal-connected and portable boo
 
 If the aforementioned supported filesystem is FAT filesystem, the /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file loaded is the stage 1 Microsoft Windows bootloader, which loads the rest of the Microsoft bootloader(/EFI/Microsoft/bootmgfw.efi), and giving control to the Windows operating system.
 
-To support using the NTFS filesystem as the target filesystem without requiring the mainboard firmware to have an NTFS filesystem driver, WoeUSB incorporates Pete Batard(the infamous Rufus utility's author) UEFI:NTFS product and installs it as the bootable medium's second FAT filesystem partition at the end of the target device, which, includes a /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file that loads an embedded NTFS filesystem driver then chain-loads the first NTFS filesystem partition's /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file, giving the control to the Windows operating system.
+To support using the NTFS filesystem as the target filesystem without requiring the mainboard firmware to have an NTFS filesystem driver, WoeUSB incorporates Pete Batard(the infamous Rufus utility's author)'s UEFI:NTFS product and installs it as the bootable medium's second FAT filesystem partition at the end of the target device, which, includes a /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file that loads an embedded NTFS filesystem driver then chain-loads the first NTFS filesystem partition's /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file, giving the control to the Windows operating system.
 
 ## Glossary
 
