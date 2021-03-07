@@ -1,6 +1,6 @@
 > NOTE: This is currently an unfinished article stub to be expanded
 
-This page explains the overall boot process of WoeUSB-prepared medium on a legacy/modern PC(BIOS/UEFI).
+This page explains the overall boot process of WoeUSB-prepared medium on a legacy/modern PC(BIOS/UEFI).  It did not attempt to describe the entire boot processes that are not related to WoeUSB.
 
 ## Hardware initialization phase(motherboard firmware)
 
@@ -19,14 +19,28 @@ In this model, the firmware loads the first 512 bytes of the boot medium, namely
 The first 466 bytes of the Master Boot Record contains the GNU GRUB bootloader's stage 1 bootstrapping code(boot.img) to chain-load its stage 2 bootstrapping code(core.img) which locates in _the gap between the Master Boot Record and the first disk partition_.  The stage 2 bootstrapping code then locates a hardcoded address of the stage 3 bootloader which is contained in a partition that contains the GNU GRUB installation prefix directory(which is /boot/grub(2) of regular GNU+Linux operating systems, and `grub` subdirectory in the WoeUSB created
 "target filesystem" in `device` prepare mode or user-specified partition's filesystem in the `partition` prepare mode).
 
+The boot process continues <a href='#in-the-rest-of-the-GNU-GRUB-bootloader' target='_self'>in the rest of the GNU GRUB bootloader</a>.
+
 ## The Modern PC boot model(a.k.a. UEFI)
+
+T.B.A.
 
 ## In the rest of the GNU GRUB bootloader
 
-## In the Microsoft Windows bootlaoder
+The GNU GRUB stage 3 bootstrapping code do some initialization and loads the embedded boot script to chain-load [the Microsoft Windows bootloader(/bootmgr)](#in-the-microsoft-windows-bootloader)
+
+## In the Microsoft Windows bootloader
+
+T.B.A.
 
 ## The Windows kernel
 
+T.B.A.
+
 ## The rest of the Windows operating system and OS installer/PE
 
+T.B.A.
+
 ## References
+
+T.B.A.
