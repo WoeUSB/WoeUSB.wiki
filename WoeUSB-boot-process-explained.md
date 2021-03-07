@@ -1,5 +1,3 @@
-> NOTE: This is currently an unfinished article stub to be expanded
-
 This page explains the overall boot process of WoeUSB-prepared medium on a legacy/modern PC(BIOS/UEFI).
 
 This article is made in the hope of letting the WoeUSB users understand the underlying "magic" that makes WoeUSB useful without dig deep into the implementation, and maybe help them to troubleshoot problems easier.  It is not error-free nor extensive in details and does not attempt to describe the entire boot processes that are out of WoeUSB's scope.
@@ -22,7 +20,7 @@ This section describes the process where the control is passed from the mainboar
 
 In this model, the firmware loads the first 512 bytes of the boot medium, namely the Master Boot Record(MBR).
 
-The first 458 bytes of the Master Boot Record contains the GNU GRUB bootloader's stage 1 bootstrapping code(boot.img) to chain-load its stage 2 bootstrapping code(core.img) which locates ***in the gap between the Master Boot Record and the first disk partition***.  The rest of the 64 bytes of MBR contains 4 partition definition entries(16 bytes each) which define the starting and the ending sectors of the physical partitions in MBR, determining the size and the location of the partitions on the disk.
+The first 446 bytes of the Master Boot Record contains the GNU GRUB bootloader's stage 1 bootstrapping code(boot.img) to chain-load its stage 2 bootstrapping code(core.img) which locates ***in the gap between the Master Boot Record and the first disk partition***.  The rest of the 64 bytes of MBR contains 4 partition definition entries(16 bytes each) which define the starting and the ending sectors of the physical partitions in MBR, determining the size and the location of the partitions on the disk.
 
 The stage 2 bootstrapping code then locates a hardcoded address of the stage 3 bootloader, which is contained in a partition that contains the GNU GRUB installation prefix directory(which is /boot/grub(2) of regular GNU+Linux operating systems, and `grub` subdirectory in the WoeUSB created "target filesystem" in `device` prepare mode or user-specified partition's filesystem in the `partition` prepare mode), and loads the rest of the GNU GRUB bootloader.
 
@@ -30,7 +28,7 @@ The rest of the GNU GRUB bootloader again, do some initialization and loads the 
 
 Note that in this section the following elements are not even mentioned, as they are really NOT the essential elements in the boot process(some mainboard implementations, however, may (unnecessary) referring them due to historical reasons):
 
-* The boot/bootable flag/bit of the MBR partitions(some mainboard firmware may assume the medium is not bootable if none of the partitions has the boot flag set, specify the `--workaround-bios-boot-flag` command-line option to work around it)
+* The boot/bootable flag/bit of an MBR partition entry(some mainboard firmware may assume the medium is not bootable if none of the partitions has the boot flag set, specify the `--workaround-bios-boot-flag` command-line option to work around it)
 * The Volume Boot Record bootstrapping code of some of the file system volumes in the partition
 
 ### The Modern PC boot model(a.k.a. UEFI)
