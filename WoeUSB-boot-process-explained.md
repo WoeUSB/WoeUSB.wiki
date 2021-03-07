@@ -22,28 +22,22 @@ This section describes the process where the control is passed from the mainboar
 
 In this model, the firmware loads the first 512 bytes of the boot medium, namely the Master Boot Record(MBR).
 
-The first 466 bytes of the Master Boot Record contains the GNU GRUB bootloader's stage 1 bootstrapping code(boot.img) to chain-load its stage 2 bootstrapping code(core.img) which locates ***in the gap between the Master Boot Record and the first disk partition***.
+The first 458 bytes of the Master Boot Record contains the GNU GRUB bootloader's stage 1 bootstrapping code(boot.img) to chain-load its stage 2 bootstrapping code(core.img) which locates ***in the gap between the Master Boot Record and the first disk partition***.  The rest of the 64 bytes of MBR contains 4 partition definition entries(16 bytes each) which define the starting and the ending sectors of the physical partitions in MBR, determining the size and the location of the partitions on the disk.
 
 The stage 2 bootstrapping code then locates a hardcoded address of the stage 3 bootloader, which is contained in a partition that contains the GNU GRUB installation prefix directory(which is /boot/grub(2) of regular GNU+Linux operating systems, and `grub` subdirectory in the WoeUSB created "target filesystem" in `device` prepare mode or user-specified partition's filesystem in the `partition` prepare mode), and loads the rest of the GNU GRUB bootloader.
 
-The rest of the GNU GRUB bootloader again, do some initialization and loads the embedded boot script to chain-load [the Microsoft Windows bootloader(/bootmgr)](#in-the-microsoft-windows-bootloader).
+The rest of the GNU GRUB bootloader again, do some initialization and loads the embedded boot script which chain-loads the Microsoft Windows bootloader(/bootmgr), giving the control to the Windows operating system.
+
+Note that in this section the following elements are not even mentioned, as they are really NOT the essential elements in the boot process(some mainboard implementations, however, may (unnecessary) referring them due to historical reasons):
+
+* The boot/bootable flag/bit of the MBR partitions(some mainboard firmware may assume the medium is not bootable if none of the partitions has the boot flag set, specify the `--workaround-bios-boot-flag` command-line option to work around it)
+* The Volume Boot Record bootstrapping code of some of the file system volumes in the partition
 
 ### The Modern PC boot model(a.k.a. UEFI)
 
-T.B.A.
-
-## In the Microsoft Windows bootloader
-
-T.B.A.
-
-## The Windows kernel
-
-T.B.A.
-
-## The rest of the Windows operating system and OS installer/PE
-
-T.B.A.
+The firmware detects whether the medium contains the EFI System Partition(a partition with a specific partition code(`0xef` for the Master Boot Record(MBR)(Yep, UEFI firmware can boot mediums with an MBR partition table) and `C12A7328-F81F-11D2-BA4B-00A0C93EC93B` for the GUID partition table(GPT), and contains a supported file system(the UEFI standard requires FAT file system support, while some vendors may support other file systems such as NTFS/exFAT)), then executes the /EFI/BOOT/BOOT{uefi_architechture_code}.EFI file which loads the rest of the Microsoft Windows bootloader(/EFI/Microsoft/bootmgfw.efi), giving the control to the Windows operating system.
 
 ## References
 
 * [GRUB - ArchWiki](https://wiki.archlinux.org/index.php/GRUB)
+* [EFI system partition - Wikipedia](https://en.wikipedia.org/wiki/EFI_system_partition)
