@@ -24,7 +24,7 @@ The first 446 bytes of the Master Boot Record contains the GNU GRUB bootloader's
 
 The stage 2 bootstrapping code then locates a hardcoded address of the stage 3 bootloader, which is contained in a partition that contains the GNU GRUB installation prefix directory(which is /boot/grub(2) of regular GNU+Linux operating systems, and `grub` subdirectory in the WoeUSB created "target filesystem" in `device` prepare mode or user-specified partition's filesystem in the `partition` prepare mode), and loads the rest of the GNU GRUB bootloader.
 
-The rest of the GNU GRUB bootloader again, do some initialization and loads the embedded boot script which chain-loads the Microsoft Windows bootloader(/bootmgr), giving the control to the Windows operating system:
+The rest of the GNU GRUB bootloader again, do some initialization and loads the embedded boot script which chain-loads the Microsoft Windows bootloader(/bootmgr), giving the control to the rest of the Windows operating system:
 
 ```grub
 # Extracted from https://github.com/WoeUSB/WoeUSB/blob/2057555/sbin/woeusb#L1600-L1602
@@ -48,9 +48,9 @@ The firmware detects whether the medium contains a supported file system(the UEF
 
 Note that the UEFI mainboard firmware _treats internal-connected and portable bootable mediums differently_ and has separate boot paths.  For internal-connected bootable medium, the path of the to-be-launched UEFI bootloader installed in the EFI System Partition(ESP)(a partition with a specific partition code(`0xef` for the Master Boot Record(MBR)(Yes, contrary to most beliefs UEFI firmware can boot mediums with an MBR partition table) and `C12A7328-F81F-11D2-BA4B-00A0C93EC93B` for the GUID partition table(GPT)) is written in the mainboard's non-volatile RAM(NVRAM).  For portable bootable medium the firmware search for a supported file system containing the aforementioned BOOT`{uefi_architechture_code}`.EFI file, there's no EFI System Partition(ESP) in this boot path.
 
-If the aforementioned supported filesystem is FAT filesystem, the /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file loaded is the stage 1 Microsoft Windows bootloader, which loads the rest of the Microsoft bootloader(/EFI/Microsoft/bootmgfw.efi), and giving control to the Windows operating system.
+If the aforementioned supported filesystem is FAT filesystem, the /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file loaded is the stage 1 Microsoft Windows bootloader, which loads the rest of the Microsoft bootloader(/EFI/Microsoft/bootmgfw.efi), and giving control to the rest of the Windows operating system.
 
-To support using the NTFS filesystem as the target filesystem without requiring the mainboard firmware to have an NTFS filesystem driver, WoeUSB incorporates Pete Batard(the infamous Rufus utility's author)'s UEFI:NTFS product and installs it as the bootable medium's second FAT filesystem partition at the end of the target device, which, includes a /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file that loads an embedded NTFS filesystem driver then chain-loads the first NTFS filesystem partition's /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file, giving the control to the Windows operating system.
+To support using the NTFS filesystem as the target filesystem without requiring the mainboard firmware to have an NTFS filesystem driver, WoeUSB incorporates Pete Batard(the infamous Rufus utility's author)'s UEFI:NTFS product and installs it as the bootable medium's second FAT filesystem partition at the end of the target device, which, includes a /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file that loads an embedded NTFS filesystem driver then chain-loads the first NTFS filesystem partition's /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file, giving the control to the rest of the Windows operating system.
 
 ## Glossary
 
