@@ -16,9 +16,9 @@ If it is supported by the firmware, the selection process may be overridden by a
 
 ## From the mainboard firmware to the bootloader
 
-This section describes the process where the 
+This section describes the process where the control is passed from the mainboard firmware to the specific bootloaders and is split into different models based on the implementation of the mainboard firmware architectures.
 
-## The Legacy PC boot model(a.k.a. BIOS)
+### The Legacy PC boot model(a.k.a. BIOS)
 
 In this model, the firmware loads the first 512 bytes of the boot medium, namely the Master Boot Record(MBR).
 
@@ -28,7 +28,7 @@ The stage 2 bootstrapping code then locates a hardcoded address of the stage 3 b
 
 The rest of the GNU GRUB bootloader again, do some initialization and loads the embedded boot script to chain-load [the Microsoft Windows bootloader(/bootmgr)](#in-the-microsoft-windows-bootloader).
 
-## The Modern PC boot model(a.k.a. UEFI)
+### The Modern PC boot model(a.k.a. UEFI)
 
 T.B.A.
 
