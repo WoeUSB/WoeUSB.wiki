@@ -39,18 +39,39 @@ Note that in this section the following elements are not even mentioned, as they
 
 ### The Modern PC boot model(a.k.a. UEFI)
 
-The firmware detects whether the medium contains a supported file system(the UEFI standard requires FAT file system support, while some vendors may support other file systems such as NTFS/exFAT) that contains a /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file, then loads it, which loads the rest of the Microsoft Windows bootloader(/EFI/Microsoft/bootmgfw.efi), giving the control to the Windows operating system.
+The firmware detects whether the medium contains a supported file system(the UEFI standard requires FAT file system support, while some vendors may support other file systems such as NTFS/exFAT) that contains a /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file then loads it.
 
 | `{uefi_architecture_code}` | corresponding CPU architecture |
 | :-: | :-: |
-| X86 | x86(i386/Intel 32) |
+| IA32 | x86(i386/Intel 32) |
 | X64 | AMD64(Intel 64) |
 
 Note that the UEFI mainboard firmware treats internal-connected and portable bootable mediums differently and has separate boot paths.  For internal-connected bootable medium, the path of the to-be-launched UEFI bootloader installed in the EFI System Partition(ESP)(a partition with a specific partition code(`0xef` for the Master Boot Record(MBR)(Yes, contrary to most beliefs UEFI firmware can boot mediums with an MBR partition table) and `C12A7328-F81F-11D2-BA4B-00A0C93EC93B` for the GUID partition table(GPT)) is written in the mainboard's non-volatile RAM(NVRAM).  For portable bootable medium the firmware search for a supported file system containing the aforementioned BOOT`{uefi_architechture_code}`.EFI file, there's no EFI System Partition(ESP) in this boot path.
 
-To support using the NTFS filesystem as the target filesystem without requiring the mainboard firmware to have an NTFS filesystem driver, WoeUSB incorporates Pete Batard(the infamous Rufus utility's author) UEFI:NTFS product, which, includes and loads an embedded NTFS filesystem driver then chain-loads the first partition filesystem's /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file, giving the control to the Windows operating system.
+If the aforementioned supported filesystem is FAT filesystem, the /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file loaded is the stage 1 Microsoft Windows bootloader, which loads the rest of the Microsoft bootloader(/EFI/Microsoft/bootmgfw.efi), and giving control to the Windows operating system.
+
+To support using the NTFS filesystem as the target filesystem without requiring the mainboard firmware to have an NTFS filesystem driver, WoeUSB incorporates Pete Batard(the infamous Rufus utility's author) UEFI:NTFS product and installs it as the bootable medium's second FAT filesystem partition at the end of the target device, which, includes a /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file that loads an embedded NTFS filesystem driver then chain-loads the first NTFS filesystem partition's /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file, giving the control to the Windows operating system.
+
+## Glossary
+
+### bootable medium
+
+A medium that contains bootstrapping code to load an operating system or a standalone application.  It can be a USB Mass Storage device(pen drives, external hard drives) or memory cards, etc.
+
+### mainboard
+
+The mainboard of the computer, also known as the motherboard.
+
+### target device
+
+A WoeUSB term referring the device that is prepared as a Windows installation device.
+
+### target partition
+
+A WoeUSB term referring the user-specified partition for Windows installation device preparation without (to an extent) destroying its original content, for the `partition` prepare mode.
 
 ## References
 
 * [GRUB - ArchWiki](https://wiki.archlinux.org/index.php/GRUB)
 * [EFI system partition - Wikipedia](https://en.wikipedia.org/wiki/EFI_system_partition)
+* [pbatard/uefi-ntfs: UEFI:NTFS - Boot NTFS partitions from UEFI](https://github.com/pbatard/uefi-ntfs)
