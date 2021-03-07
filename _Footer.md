@@ -1,3 +1,3 @@
-Copyright © 2020 WoeUSB Contributors  
-Contents in this Wiki are licensed under the [Creative Commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/) (and any recent version of your preference).  
-**Participating the contribution of this Wiki indicates that you are agree to license your contribution under the same terms.**
+Copyright © WoeUSB Contributors  
+Unless otherwise specified, the content of this Wiki is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/) (and any recent version of your preference).  
+**Participating in the contribution of this Wiki indicates that you are agreeing to license your contribution under the same terms.**
