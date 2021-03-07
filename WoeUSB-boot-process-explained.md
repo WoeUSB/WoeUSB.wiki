@@ -24,7 +24,13 @@ The first 446 bytes of the Master Boot Record contains the GNU GRUB bootloader's
 
 The stage 2 bootstrapping code then locates a hardcoded address of the stage 3 bootloader, which is contained in a partition that contains the GNU GRUB installation prefix directory(which is /boot/grub(2) of regular GNU+Linux operating systems, and `grub` subdirectory in the WoeUSB created "target filesystem" in `device` prepare mode or user-specified partition's filesystem in the `partition` prepare mode), and loads the rest of the GNU GRUB bootloader.
 
-The rest of the GNU GRUB bootloader again, do some initialization and loads the embedded boot script which chain-loads the Microsoft Windows bootloader(/bootmgr), giving the control to the Windows operating system.
+The rest of the GNU GRUB bootloader again, do some initialization and loads the embedded boot script which chain-loads the Microsoft Windows bootloader(/bootmgr), giving the control to the Windows operating system:
+
+```grub
+# Extracted from https://github.com/WoeUSB/WoeUSB/blob/2057555/sbin/woeusb#L1600-L1602
+ntldr /bootmgr
+boot
+```
 
 Note that in this section the following elements are not even mentioned, as they are really NOT the essential elements in the boot process(some mainboard implementations, however, may (unnecessary) referring them due to historical reasons):
 
