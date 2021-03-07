@@ -39,12 +39,16 @@ Note that in this section the following elements are not even mentioned, as they
 
 ### The Modern PC boot model(a.k.a. UEFI)
 
-The firmware detects whether the medium contains the EFI System Partition(ESP)(a partition with a specific partition code(`0xef` for the Master Boot Record(MBR)(Yes, contrary to most beliefs UEFI firmware can boot mediums with an MBR partition table) and `C12A7328-F81F-11D2-BA4B-00A0C93EC93B` for the GUID partition table(GPT), and contains a supported file system(the UEFI standard requires FAT file system support, while some vendors may support other file systems such as NTFS/exFAT)), then executes the /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file which loads the rest of the Microsoft Windows bootloader(/EFI/Microsoft/bootmgfw.efi), giving the control to the Windows operating system.
+The firmware detects whether the medium contains a supported file system(the UEFI standard requires FAT file system support, while some vendors may support other file systems such as NTFS/exFAT) that contains a /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file, then loads it, which loads the rest of the Microsoft Windows bootloader(/EFI/Microsoft/bootmgfw.efi), giving the control to the Windows operating system.
 
 | `{uefi_architecture_code}` | corresponding CPU architecture |
 | :-: | :-: |
 | X86 | x86(i386/Intel 32) |
 | X64 | AMD64(Intel 64) |
+
+Note that the UEFI mainboard firmware treats internal-connected and portable bootable mediums differently and has separate boot paths.  For internal-connected bootable medium, the path of the to-be-launched UEFI bootloader installed in the EFI System Partition(ESP)(a partition with a specific partition code(`0xef` for the Master Boot Record(MBR)(Yes, contrary to most beliefs UEFI firmware can boot mediums with an MBR partition table) and `C12A7328-F81F-11D2-BA4B-00A0C93EC93B` for the GUID partition table(GPT)) is written in the mainboard's non-volatile RAM(NVRAM).  For portable bootable medium the firmware search for a supported file system containing the aforementioned BOOT`{uefi_architechture_code}`.EFI file, there's no EFI System Partition(ESP) in this boot path.
+
+To support using the NTFS filesystem as the target filesystem without requiring the mainboard firmware to have an NTFS filesystem driver, WoeUSB incorporates Pete Batard(the infamous Rufus utility's author) UEFI:NTFS product, which, includes and loads an embedded NTFS filesystem driver then chain-loads the first partition filesystem's /EFI/BOOT/BOOT`{uefi_architechture_code}`.EFI file, giving the control to the Windows operating system.
 
 ## References
 
