@@ -62,13 +62,29 @@ A medium that contains bootstrapping code to load an operating system or a stand
 
 The mainboard of the computer, also known as the motherboard.
 
+### source media
+
+The user-specified Windows installation medium that contains the Windows installation data, can be an ISO image or a physical optical disk drive.
+
 ### target device
 
 A WoeUSB term referring the device that is prepared as a Windows installation device.
 
+### target filesystem
+
+A WoeUSB term referring the filesystem for installing the Windows installation data from the [source-media](#source-media)
+
 ### target partition
 
 A WoeUSB term referring the user-specified partition for Windows installation device preparation without (to an extent) destroying its original content, for the `partition` prepare mode.
+
+### The `device` preparation mode
+
+A WoeUSB operating mode that destroys the entire content of the [target device](#target-device), re-creates partition(s) that spans the entire target device, copies the Windows installation data from the [source media](#source-media) into the target device, and applies magics that make the target device bootable by the computer.
+
+### The `partition` preparation mdoe
+
+A WoeUSB operating mode that copies the Windows installation data from the [source media](#source-media) to the [target filesystem](#target-filesystem) of the user-specified [target partition](#target-partition), and applies magics that makes the target device bootable by the computer.
 
 ## References
 
