@@ -8,7 +8,7 @@ After the system received the power-on signal, the hardware initialization phase
 
 ## Selecting a bootable medium
 
-After hardware initialization, the motherboard firmware will detect which medium(hard disk drives, optical disk drives, USB storage devices, and even an Ethernet interface) contains a valid bootstrapping code to continue the boot process.  It has a preset/customizable priority list that determines which medium has the priority, if one medium does not contain valid bootstrapping code the motherboard firmware checks the next one in the list.
+After hardware initialization, the motherboard firmware will detect which medium(hard disk drives, optical disk drives, USB storage devices, and even an Ethernet interface) contains a valid bootstrapping code to continue the boot process.  It has a preset/customizable priority list that determines which medium to check first, if one medium does not contain valid bootstrapping code the motherboard firmware checks the next one in the list.
 
 If it is supported by the firmware, the selection process may be overridden by a specific keystroke/hardware switch during the hardware initialization phase.  In this case, the firmware may present a menu of boot medium candidates for the user to choose from, and continue the boot process with the selected medium.
 
