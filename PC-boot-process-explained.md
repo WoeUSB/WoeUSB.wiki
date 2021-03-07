@@ -1,6 +1,6 @@
 > NOTE: This is currently an unfinished article stub to be expanded
 
-This page explains the overall boot process of WoeUSB-prepared medium on a legacy/modern PC(BIOS/UEFI).  It did not attempt to describe the entire boot processes that are not related to WoeUSB.
+This page explains the overall boot process of WoeUSB-prepared medium on a legacy/modern PC(BIOS/UEFI).  It did not attempt to describe the entire boot processes that are out of WoeUSB's scope.
 
 ## Hardware initialization phase(motherboard firmware)
 
