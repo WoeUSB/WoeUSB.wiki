@@ -72,7 +72,7 @@ A WoeUSB term referring the device that is prepared as a Windows installation de
 
 ### target filesystem
 
-A WoeUSB term referring the filesystem for installing the Windows installation data from the [source-media](#source-media)
+A WoeUSB term referring the filesystem containing the Windows installation data from the [source-media](#source-media)
 
 ### target partition
 
@@ -80,7 +80,7 @@ A WoeUSB term referring the user-specified partition for Windows installation de
 
 ### The `device` preparation mode
 
-A WoeUSB operating mode that destroys the entire content of the [target device](#target-device), re-creates partition(s) that spans the entire target device, copies the Windows installation data from the [source media](#source-media) into the target device, and applies magics that make the target device bootable by the computer.
+A WoeUSB operating mode that destroys the entire content of the [target device](#target-device), re-creates partition(s) that spans the entire target device, copies the Windows installation data from the [source media](#source-media) into the [target filesystem](#target-filesystem), and applies magics that make the target device bootable by the computer.
 
 ### The `partition` preparation mdoe
 
