@@ -19,7 +19,8 @@ sudo apt install \
     p7zip-full \
     parted \
     util-linux \
-    wget
+    wget \
+    wimtools
 ```
 
 ## CentOS 7
