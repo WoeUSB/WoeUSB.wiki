@@ -23,7 +23,7 @@ We prefer long version of command-line options in our external command calls by 
 
 ```shell
 rm \
-    --recursive
+    --recursive \
     unneeded-stuffs/
 ```
 
@@ -31,7 +31,7 @@ may not be supported in contrast of:
 
 ```shell
 rm \
-    -r
+    -r \
     unneeded-stuffs/
 ```
 
