@@ -31,3 +31,7 @@ CentOS 7 ships the 4.2 version of the Bash script interpreter, which is not comp
 sudo yum install \
     # T.B.A.
 ```
+
+# Fedora
+
+sudo dnf install bash dosfstools findutils grep gawk grub2-common grub2-pc ntfs-3g p7zip
