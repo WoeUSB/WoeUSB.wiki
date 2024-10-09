@@ -32,7 +32,7 @@ sudo yum install \
     # T.B.A.
 ```
 
-# Fedora
+## Fedora
 
 ```
 sudo dnf install bash dosfstools findutils grep gawk grub2-common grub2-pc ntfs-3g p7zip
