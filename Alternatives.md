@@ -1,4 +1,4 @@
-This page lists all known alternatives/alternative-like of WoeUSB.  As the old Chinese saying by Confucius: "三人行，必有我師焉(Three people walking together shall have someone can be served as my mentor)", alternatives shall serve great examples on how we can improve WoeUSB.
+This page lists all known alternatives of WoeUSB(-ng).  As the old Chinese saying by Confucius: "三人行，必有我師焉(Three people walking together shall have someone that can serve as my mentor)", alternatives shall serve as great examples of how we can improve WoeUSB.
 
 Data source: [WoeUSB Alternatives and Similar Software - AlternativeTo.net](https://alternativeto.net/software/woeusb/)
 
