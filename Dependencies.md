@@ -2,9 +2,9 @@ The page documents distro-specific details regarding [WoeUSB's software dependen
 
 You may also add sections specific to a certain release of a certain OS distribution if it requires release-specific instructions.
 
-## Ubuntu
+## Ubuntu/Debian
 
-This section documents how to install [WoeUSB software dependencies](https://github.com/WoeUSB/WoeUSB#dependencies) on a recent Ubuntu operating system.
+This section documents how to install [WoeUSB software dependencies](https://github.com/WoeUSB/WoeUSB#dependencies) on a recent Ubuntu/Debian operating system.
 
 ```command
 sudo apt install \
