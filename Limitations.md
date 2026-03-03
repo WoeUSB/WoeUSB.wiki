@@ -11,7 +11,7 @@ Rufus's author has implemented a UEFI NTFS driver, and since WoeUSB v3.0.0 it is
         --target-filesystem NTFS \
         --device Win10_1809Oct_EnglishInternational_x64.iso /dev/sdX
 
-Refer [issue #144](https://github.com/slacka/WoeUSB/issues/144) for more info
+Refer [issue #144](https://github.com/WoeUSB/WoeUSB/issues/144) for more info
 
 ## Interpreter(`bash`) Support Limitations
 WoeUSB requires several capabilities that are not available in the old versions of GNU Bash, refer the [Compatibility](https://github.com/slacka/WoeUSB/wiki/Compatibility#gnu-bash) page for more info.
