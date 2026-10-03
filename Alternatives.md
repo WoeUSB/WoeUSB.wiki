@@ -53,12 +53,6 @@ This list is supposed to be sorted alphabetically.
 * Windows-only
 * Free<sub>dom</sub> Software(Though the source code is GPL'd open)
 
-## [WinUSB (upstream origin branch)](http://en.congelli.eu/prog_info_winusb.html)
-* GNU/Linux only
-* Based on Bash & WxWidgets(wrapper)
-* Only supports legacy PC booting(as of 2017/10/31)
-* Has official PPA
-
 ## [WinUSB - Create Windows bootable USB for multiboot without formatting](https://www.winusb.net/)
 * Windows-only
 * Freeware(?)
